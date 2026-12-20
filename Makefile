@@ -1,10 +1,10 @@
 all: build
 
 build:
-	npm run build
+	bun run build
 
 test:
 	echo Do nothing.
 
 release: build
-	npm run deploy
+	bun run deploy

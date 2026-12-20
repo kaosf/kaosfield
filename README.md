@@ -11,14 +11,15 @@ Build with:
 Install Node.js and dependencies.
 
 ```sh
+asdf plugin add bun
 asdf install
-npm i
+bun i
 ```
 
 Build.
 
 ```sh
-npm run build
+bun run build
 ```
 
 Deployment.
@@ -26,13 +27,13 @@ Deployment.
 ```sh
 cp deploy.sh.example deploy.sh
 # Edit deploy.sh
-npm run deploy
+bun run deploy
 ```
 
 ## How to inline CSS and image
 
 ```sh
-npx css-minify -f static/stylesheets/style.css -o . && cat style.min.css && rm -f style.min.css
+bunx --bun css-minify -f static/stylesheets/style.css -o . && cat style.min.css && rm -f style.min.css
 ```
 
 Inline it into `<style>...here...</style>`.
