@@ -1,13 +1,9 @@
 ## Calculate SHA256
 
 ```sh
-wget 'https://cdn.jsdelivr.net/npm/nostr-zap@0.21.0'
-sha256sum nostr-zap@0.21.0 #=> 68dc10e9707b8a304168c7a94b86b507e6b16f952be58ca136a3c28013b371c8
-echo -n 68dc10e9707b8a304168c7a94b86b507e6b16f952be58ca136a3c28013b371c8 | xxd -r -p | base64 #=> aNwQ6XB7ijBBaMepS4a1B+axb5Ur5YyhNqPCgBOzccg=
-
-wget 'https://cdn.jsdelivr.net/npm/nostr-zap-view@1.4.3'
-sha256sum nostr-zap-view@1.4.3 #=> 6adc894f3e74a4a6e8e453608f10c96b79290e5de1c564ae10c0fd620fe0a4b2
-echo -n 6adc894f3e74a4a6e8e453608f10c96b79290e5de1c564ae10c0fd620fe0a4b2 | xxd -r -p | base64 #=> atyJTz50pKbo5FNgjxDJa3kpDl3hxWSuEMD9Yg/gpLI=
+wget 'https://cdn.jsdelivr.net/npm/anyzap@1.2.0'
+sha256sum anyzap@1.2.0 #=> 205dfc3bf503a4df740d4d983f97092cd282f9dff573f64d7419212c517d8415
+echo -n 205dfc3bf503a4df740d4d983f97092cd282f9dff573f64d7419212c517d8415 | xxd -r -p | basenc --base64 #=> IF38O/UDpN90DU2YP5cJLNKC+d/1c/ZNdBkhLFF9hBU=
 ```
 
 ## References
