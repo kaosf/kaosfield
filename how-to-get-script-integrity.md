@@ -1,9 +1,11 @@
 ## Calculate SHA256
 
 ```sh
-wget 'https://cdn.jsdelivr.net/npm/anyzap@1.2.0'
-sha256sum anyzap@1.2.0 #=> 205dfc3bf503a4df740d4d983f97092cd282f9dff573f64d7419212c517d8415
-echo -n 205dfc3bf503a4df740d4d983f97092cd282f9dff573f64d7419212c517d8415 | xxd -r -p | basenc --base64 #=> IF38O/UDpN90DU2YP5cJLNKC+d/1c/ZNdBkhLFF9hBU=
+wget 'https://cdn.jsdelivr.net/npm/anyzap@1.3.0'
+sha256sum anyzap@1.3.0
+#=> aadd05e999fecf41763ea32b83f03c4a5c44bae09789673ed04a10473aa8138a
+echo -n aadd05e999fecf41763ea32b83f03c4a5c44bae09789673ed04a10473aa8138a | xxd -r -p | basenc --base64
+#=> qt0F6Zn+z0F2PqMrg/A8SlxEuuCXiWc+0EoQRzqoE4o=
 ```
 
 ## References
